@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery DOM Manipulation & Traversal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>jQuery DOM Manipulation & Traversal</h1>
+        
+        <h2>Fruit List</h2>
+        
+        <div class="controls">
+            <button id="change-color">Change Text Color to Blue</button>
+            <button id="add-mango">Add Mango</button>
+            <button id="highlight-first-last">Highlight First & Last</button>
+            <button id="reset">Reset</button>
+        </div>
+        
+        <ul id="fruit-list">
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Cherry</li>
+        </ul>
+        
+        <div id="item-count">Total items: 3</div>
+        
+        <div class="info">
+            <strong>Operations performed:</strong>
+            <ul id="operations-log" style="list-style: disc; padding-left: 20px; margin-top: 10px;">
+                <li>Initial list created with 3 items</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js">
+    </script>
+</body>
+</html>
